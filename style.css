@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: black;
+    color: #1b4332;
+    padding: 20px;
+}
+.gtc{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.gtc img{
+    max-width: 310px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    margin-bottom: 20pxpx;
+    color: #fff;
+    padding-bottom: 10px;
+}
+
+.top-title {
+    font-size: 2rem;
+    margin: 35px, 15px;
+    color: #ffffff;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.top-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    
+}
+
+.top-card {
+    background-color: azure;
+    padding: 12px 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
+    min-width: 180px;
+    text-align: center;
+    color: black;
+}
+
+.top-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.top-card h2 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    background-color: black;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+    border: 1px solid #e2d5c1;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card img {
+    /* max-width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px; */
+    width: 100%;
+    height: auto;
+
+    object-fit: cover;
+    border-radius: 16px;
+}
+ 
+
+.card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color:white;
+    padding: 10px;
+    text-align: center;
+}
+
+.card p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.read-more-label {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: dimgray;
+    color: azure;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.read-more-label:hover {
+    background-color: gray;
+}
+
+input.modal-toggle {
+    display: none;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+input.modal-toggle:checked+.modal {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-content {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    position: relative;
+}
+
+.modal-content img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: #1b4332;
+}
+
+.footer {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #1b4332;
+}
+
+.fa-whatsapp {
+    font-size: 40px;
+    color: #25D366;
+    cursor: pointer;
+}
+ .swiper { width: 100%; height: auto; padding: 20px 0;  }
+
+        .card2 {
+            
+            border-radius: 15px;
+            border: 2px solid #e9a15a; /* لون الإطار زي اللي في الصورة */
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card2 img { width: 70%; border-radius: 10px; margin-bottom: 15px; }
+
+        .card2 h3 { font-size: 1.2rem; color: #333; margin-bottom: 10px; }
+
+        .read-more {
+            background: #555;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        /* تنسيق الأسهم */
+        .swiper-button-next, .swiper-button-prev {
+            color: #e9a15a; /* لون الأسهم */
+        }
+        .oo{
+            margin: 30px;
+            font-size: 40px;
+        }
+        /* موبايل */
+        @media(max-width:600px){
+            body{
+                padding: 10px;
+            }
+            h1{
+                font-size: 1.6rem;
+            }
+            .card{
+                padding: 15px;
+            }
+            .fa-whatsapp{
+                font-size: 32px;
+            }
+        }
+        /* تابلت */
+        @media(max-width:992px){
+            h1{
+                font-size: 2.2rem;
+            }
+        }
